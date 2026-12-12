@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 333" role="img" aria-label="일자산 분위기 그림">
+  <rect width="500" height="333" fill="#fff4d6"/>
+  <circle cx="90" cy="80" r="32" fill="#ffc94d"/>
+  <path d="M0 205Q60 170 130 180H370Q440 170 500 200V333H0Z" fill="#93b979"/><path d="M0 265Q250 225 500 265V333H0Z" fill="#6f9d5f"/>
+  <path d="M40 320Q180 250 270 285T470 250" stroke="#efdcb0" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <g transform="translate(150 175) scale(0.6)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#4f8a5b"/></g>
+  <g transform="translate(200 178) scale(0.5)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#76ab6a"/></g>
+  <g transform="translate(320 176) scale(0.6)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#4f8a5b"/></g>
+  <g transform="translate(420 250) scale(1)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#5d9a62"/></g>
+  <g transform="translate(70 255) scale(1.1)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#4f8a5b"/></g>
+</svg>
