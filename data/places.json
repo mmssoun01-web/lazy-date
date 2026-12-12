@@ -873,6 +873,96 @@
       "source": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EC%9E%90%EC%82%B0",
       "lat": 37.53231,
       "lng": 127.15199
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "분화구를 품은 바닷가의 화산 봉우리",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89",
+      "lat": 33.45853,
+      "lng": 126.94225
+    },
+    {
+      "region": "제주",
+      "name": "한라산",
+      "desc": "백록담을 품은 제주의 중심 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%9D%BC%EC%82%B0",
+      "lat": 33.36167,
+      "lng": 126.52917
+    },
+    {
+      "region": "제주",
+      "name": "우도",
+      "desc": "소가 누운 모양이라 불리는 작은 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%8F%84",
+      "lat": 33.50528,
+      "lng": 126.95583
+    },
+    {
+      "region": "제주",
+      "name": "섭지코지",
+      "desc": "성산 바다로 뻗어 나온 해안 언덕",
+      "kind": "해안",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80",
+      "lat": 33.42404,
+      "lng": 126.93073
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "하늘과 땅이 만난 연못이라는 폭포",
+      "kind": "폭포",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC",
+      "lat": 33.24694,
+      "lng": 126.55442
+    },
+    {
+      "region": "제주",
+      "name": "정방폭포",
+      "desc": "서귀포 바닷가의 이름난 폭포",
+      "kind": "폭포",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B0%A9%ED%8F%AD%ED%8F%AC",
+      "lat": 33.24667,
+      "lng": 126.57139
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "한림읍에 있는 서쪽 바닷가 해변",
+      "kind": "해변",
+      "source": "https://ko.wikipedia.org/wiki/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+      "lat": 33.3943,
+      "lng": 126.2399
+    },
+    {
+      "region": "제주",
+      "name": "비자림",
+      "desc": "비자나무가 우거진 천연기념물 숲",
+      "kind": "숲",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%ED%8F%89%EB%8C%80%EB%A6%AC_%EB%B9%84%EC%9E%90%EB%82%98%EB%AC%B4_%EC%88%B2",
+      "lat": 33.485,
+      "lng": 126.81028
+    },
+    {
+      "region": "제주",
+      "name": "산방산",
+      "desc": "해식동굴을 품은 서귀포의 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%82%B0%EB%B0%A9%EC%82%B0",
+      "lat": 33.24156,
+      "lng": 126.31334
+    },
+    {
+      "region": "제주",
+      "name": "국립제주박물관",
+      "desc": "제주의 역사를 만나는 박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A0%9C%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 33.514,
+      "lng": 126.54897
     }
   ]
 }
