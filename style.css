@@ -26,7 +26,7 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
 
 #regions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 
-#regions button {
+#regions button, #indoor {
   padding: 8px 16px;
   border: 1px solid var(--blossom);
   border-radius: 999px;
@@ -36,14 +36,16 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
   cursor: pointer;
 }
 
-#regions button:hover { background: var(--blossom-light); }
+#regions button:hover, #indoor:hover { background: var(--blossom-light); }
 
-#regions button[aria-pressed="true"] {
+#regions button[aria-pressed="true"], #indoor[aria-pressed="true"] {
   background: var(--blossom);
   font-weight: 700;
 }
 
 button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); outline-offset: 2px; }
+
+#indoor { display: block; margin: 16px auto 0; }
 
 #status { text-align: center; margin: 24px 0 16px; }
 

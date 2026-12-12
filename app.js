@@ -2,6 +2,8 @@ const regionsEl = document.getElementById('regions');
 const statusEl = document.getElementById('status');
 const cardsEl = document.getElementById('cards');
 const mapEl = document.getElementById('map');
+const indoorEl = document.getElementById('indoor');
+let selected;
 
 // 데이터는 웹에서 모은 것이라 innerHTML 대신 textContent 로만 넣는다.
 function el(tag, text, className) {
@@ -80,13 +82,16 @@ function card(place, marker) {
 }
 
 function show(region, places) {
-  const found = places.filter((p) => p.region === region);
+  selected = region;
+  const indoorOnly = indoorEl.getAttribute('aria-pressed') === 'true';
+  const found = places.filter((p) => p.region === region && (!indoorOnly || p.indoor));
   for (const button of regionsEl.children) {
     button.setAttribute('aria-pressed', String(button.textContent === region));
   }
   const pins = showPins(found);
   cardsEl.replaceChildren(...found.map((p) => card(p, pins.get(p))));
-  statusEl.textContent = found.length ? `${region} 추천 ${found.length}곳` : `${region}에는 아직 장소가 없어요.`;
+  const label = indoorOnly ? '실내 ' : '';
+  statusEl.textContent = found.length ? `${region} ${label}추천 ${found.length}곳` : `${region}에는 아직 ${label}장소가 없어요.`;
 }
 
 fetch('data/places.json', { cache: 'no-store' })
@@ -102,6 +107,10 @@ fetch('data/places.json', { cache: 'no-store' })
       button.addEventListener('click', () => show(region, places));
       regionsEl.append(button);
     }
+    indoorEl.addEventListener('click', () => {
+      indoorEl.setAttribute('aria-pressed', String(indoorEl.getAttribute('aria-pressed') !== 'true'));
+      if (selected) show(selected, places);
+    });
     statusEl.textContent = '지역을 누르면 갈 만한 곳이 나와요.';
   })
   .catch((err) => {
