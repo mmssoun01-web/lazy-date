@@ -48,6 +48,15 @@ function showPins(found) {
 function card(place, marker) {
   const li = document.createElement('li');
   li.append(el('span', place.kind, 'kind'), el('h3', place.name), el('p', place.desc));
+  if (/^(https:\/\/|images\/)/.test(place.image)) {
+    const img = el('img', '', 'photo');
+    img.alt = `${place.name} 사진`;
+    img.loading = 'lazy';
+    // 외부 주소는 언젠가 깨질 수 있으니, 그때는 사진 없는 카드로 둔다.
+    img.onerror = () => img.remove();
+    img.src = place.image;
+    li.prepend(img);
+  }
   if (marker) {
     const button = el('button', '지도에서 보기', 'locate');
     button.type = 'button';
