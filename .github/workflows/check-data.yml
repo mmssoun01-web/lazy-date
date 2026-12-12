@@ -1,0 +1,78 @@
+name: check-data
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: 장소 데이터 검사
+        shell: python3 {0}
+        run: |
+          import json, sys, time, urllib.request, xml.etree.ElementTree as ET
+          from urllib.error import HTTPError
+
+          # 위키미디어는 누구인지 밝히지 않는 요청을 막는다.
+          AGENT = "lazy-date-data-check/1.0 (https://github.com/mmssoun01-web/lazy-date)"
+          MAGIC = (b"\xff\xd8\xff", b"\x89PNG", b"GIF8", b"<svg", b"<?xml")
+
+          def check_remote(url):
+              for attempt in range(5):
+                  wait = 2 ** attempt
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+                      with urllib.request.urlopen(req, timeout=20) as res:
+                          head = res.read(16)
+                          kind = res.headers.get_content_type()
+                      webp = head[:4] == b"RIFF" and head[8:12] == b"WEBP"
+                      if kind.startswith("image/") and (webp or head.startswith(MAGIC)):
+                          return None
+                      return f"이미지가 아님 (Content-Type: {kind})"
+                  except HTTPError as e:
+                      error = f"HTTP {e.code}"
+                      if e.code != 429 and e.code < 500:
+                          return error
+                      retry_after = e.headers.get("Retry-After", "")
+                      if retry_after.isdigit():
+                          wait = min(int(retry_after), 60)
+                  except Exception as e:
+                      error = str(e)
+                  time.sleep(wait)
+              return f"{error} (5번 시도해도 확인하지 못함)"
+
+          def check_image(src):
+              if not isinstance(src, str) or not src.startswith(("https://", "images/")):
+                  return "image 는 https:// 주소나 images/ 파일이어야 함"
+              if src.startswith("https://"):
+                  time.sleep(0.5)
+                  return check_remote(src)
+              try:
+                  root = ET.parse(src).getroot()
+              except (OSError, ET.ParseError) as e:
+                  return f"SVG 파일을 열 수 없음: {e}"
+              return None if root.tag == "{http://www.w3.org/2000/svg}svg" else "SVG 가 아님"
+
+          with open("data/places.json", encoding="utf-8") as f:
+              places = json.load(f)["places"]
+
+          errors = [] if places else ["places 가 비어 있음"]
+          for number, place in enumerate(places, 1):
+              who = f"{number}번째 장소 {place.get('name', '')}"
+              for key in ("region", "name", "desc"):
+                  if not isinstance(place.get(key), str) or not place[key].strip():
+                      errors.append(f"{who}: {key} 가 없음")
+              if not isinstance(place.get("indoor"), bool):
+                  errors.append(f"{who}: indoor 가 true/false 가 아님 ({place.get('indoor')!r})")
+              problem = check_image(place.get("image"))
+              if problem:
+                  errors.append(f"{who}: {problem} - {place.get('image')}")
+
+          for error in errors:
+              print(f"::error file=data/places.json::{error}")
+          print(f"장소 {len(places)}곳 검사, 문제 {len(errors)}건")
+          sys.exit(1 if errors else 0)
