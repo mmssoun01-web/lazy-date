@@ -1,8 +1,8 @@
 :root {
-  --blossom: #ffb7c5;
-  --blossom-light: #fff0f4;
-  --blossom-deep: #a8325a;
-  --text: #4a2f38;
+  --accent: #ffd43b;
+  --accent-light: #fff9db;
+  --accent-deep: #7a5b00;
+  --text: #463a14;
 }
 
 * { box-sizing: border-box; }
@@ -11,15 +11,15 @@ body {
   min-height: 100vh;
   margin: 0;
   font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif;
-  background: linear-gradient(var(--blossom-light), #fff 420px) no-repeat #fff;
+  background: linear-gradient(var(--accent-light), #fff 420px) no-repeat #fff;
   color: var(--text);
   word-break: keep-all;
 }
 
 header { padding: 40px 20px 16px; text-align: center; }
-.intro { margin: 0 0 8px; color: var(--blossom-deep); }
+.intro { margin: 0 0 8px; color: var(--accent-deep); }
 h1 { margin: 0; font-size: 1.9rem; }
-.tagline { margin: 8px 0 0; color: var(--blossom-deep); font-weight: 700; }
+.tagline { margin: 8px 0 0; color: var(--accent-deep); font-weight: 700; }
 h2 { font-size: 1.05rem; text-align: center; }
 
 main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
@@ -28,7 +28,7 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
 
 #regions button {
   padding: 8px 16px;
-  border: 1px solid var(--blossom);
+  border: 1px solid var(--accent);
   border-radius: 999px;
   background: #fff;
   color: var(--text);
@@ -36,14 +36,14 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
   cursor: pointer;
 }
 
-#regions button:hover { background: var(--blossom-light); }
+#regions button:hover { background: var(--accent-light); }
 
 #regions button[aria-pressed="true"] {
-  background: var(--blossom);
+  background: var(--accent);
   font-weight: 700;
 }
 
-button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); outline-offset: 2px; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent-deep); outline-offset: 2px; }
 
 #status { text-align: center; margin: 24px 0 16px; }
 
@@ -51,29 +51,29 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); 
 #map {
   height: 360px;
   margin-bottom: 16px;
-  border: 2px solid var(--blossom);
+  border: 2px solid var(--accent);
   border-radius: 16px;
   isolation: isolate;
 }
 
-#map .pin { stroke: var(--blossom-deep); stroke-width: 2; fill: var(--blossom); fill-opacity: 0.9; }
-#map a { color: var(--blossom-deep); }
+#map .pin { stroke: var(--accent-deep); stroke-width: 2; fill: var(--accent); fill-opacity: 0.9; }
+#map a { color: var(--accent-deep); }
 .leaflet-popup-content { color: var(--text); font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif; }
 
 .locate {
   display: block;
   margin-bottom: 10px;
   padding: 6px 14px;
-  border: 1px solid var(--blossom);
+  border: 1px solid var(--accent);
   border-radius: 999px;
-  background: var(--blossom-light);
-  color: var(--blossom-deep);
+  background: var(--accent-light);
+  color: var(--accent-deep);
   font: inherit;
   font-size: 0.85rem;
   cursor: pointer;
 }
 
-.locate:hover { background: var(--blossom); color: var(--text); }
+.locate:hover { background: var(--accent); color: var(--text); }
 
 #cards {
   display: grid;
@@ -86,21 +86,21 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); 
 
 #cards li {
   padding: 20px;
-  border: 1px solid var(--blossom);
+  border: 1px solid var(--accent);
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 4px 14px rgb(255 183 197 / 35%);
+  box-shadow: 0 4px 14px rgb(255 212 59 / 35%);
 }
 
 .kind {
   display: inline-block;
   padding: 2px 10px;
   border-radius: 999px;
-  background: var(--blossom-light);
-  color: var(--blossom-deep);
+  background: var(--accent-light);
+  color: var(--accent-deep);
   font-size: 0.8rem;
 }
 
 #cards h3 { margin: 10px 0 6px; font-size: 1.15rem; }
 #cards p { margin: 0 0 12px; }
-#cards a { color: var(--blossom-deep); font-size: 0.85rem; }
+#cards a { color: var(--accent-deep); font-size: 0.85rem; }
