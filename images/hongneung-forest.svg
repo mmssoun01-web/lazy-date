@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 333" role="img" aria-label="홍릉숲 분위기 그림">
+  <rect width="500" height="333" fill="#e8f4e4"/>
+  <path d="M0 230Q250 190 500 230V333H0Z" fill="#a9cf8f"/><path d="M215 333Q300 270 245 215H265Q340 270 300 333Z" fill="#e8d3a8"/>
+  <g transform="translate(60 220) scale(1.6)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#4f8a5b"/></g>
+  <g transform="translate(135 205) scale(1.1)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#76ab6a"/></g>
+  <g transform="translate(195 190) scale(0.7)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#5d9a62"/></g>
+  <g transform="translate(330 195) scale(0.9)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#76ab6a"/></g>
+  <g transform="translate(395 215) scale(1.4)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#4f8a5b"/></g>
+  <g transform="translate(465 235) scale(1.8)"><rect x="-4" y="0" width="8" height="30" fill="#7a5a43"/><circle cy="-18" r="30" fill="#5d9a62"/></g>
+</svg>

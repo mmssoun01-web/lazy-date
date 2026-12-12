@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 333" role="img" aria-label="호암산 분위기 그림">
+  <rect width="500" height="333" fill="#dcebf7"/>
+  <path d="M0 290 130 150 210 200 300 90 390 190 500 130V333H0Z" fill="#7f9a86"/>
+  <path d="M245 152 300 90 352 148 330 165 305 140 285 168Z" fill="#cfcac0"/>
+  <path d="M0 290Q150 240 260 290T500 270V333H0Z" fill="#4f7355"/>
+  <g transform="translate(55 295) scale(0.9)"><rect x="-4" y="0" width="8" height="24" fill="#6b4a36"/><path d="M0-80 30-30H14L38 4H-38L-14-30H-30Z" fill="#355c43"/></g>
+  <g transform="translate(105 305) scale(0.6)"><rect x="-4" y="0" width="8" height="24" fill="#6b4a36"/><path d="M0-80 30-30H14L38 4H-38L-14-30H-30Z" fill="#3f6b4c"/></g>
+  <g transform="translate(420 290) scale(1)"><rect x="-4" y="0" width="8" height="24" fill="#6b4a36"/><path d="M0-80 30-30H14L38 4H-38L-14-30H-30Z" fill="#355c43"/></g>
+  <g transform="translate(465 300) scale(0.7)"><rect x="-4" y="0" width="8" height="24" fill="#6b4a36"/><path d="M0-80 30-30H14L38 4H-38L-14-30H-30Z" fill="#3f6b4c"/></g>
+</svg>

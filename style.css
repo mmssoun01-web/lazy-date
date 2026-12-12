@@ -92,6 +92,15 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); 
   box-shadow: 0 4px 14px rgb(255 183 197 / 35%);
 }
 
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 .kind {
   display: inline-block;
   padding: 2px 10px;

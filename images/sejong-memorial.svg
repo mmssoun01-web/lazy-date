@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 333" role="img" aria-label="세종대왕기념관 분위기 그림">
+  <rect width="500" height="333" fill="#fdf1dc"/>
+  <rect y="260" width="500" height="73" fill="#d9c7a5"/>
+  <path d="M90 140Q120 135 140 90H360Q380 135 410 140Z" fill="#4a5568"/><rect x="130" y="140" width="240" height="110" fill="#a8432f"/><rect x="110" y="250" width="280" height="16" fill="#b9a887"/>
+  <g fill="#fdf1dc"><rect x="150" y="165" width="50" height="85"/><rect x="225" y="165" width="50" height="85"/><rect x="300" y="165" width="50" height="85"/></g>
+  <g font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="bold" fill="#8a6d3b" text-anchor="middle"><text x="50" y="80">ㄱ</text><text x="450" y="70">ㅎ</text><text x="60" y="215">ㅏ</text><text x="445" y="200">ㅁ</text></g>
+</svg>
