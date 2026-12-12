@@ -1,6 +1,7 @@
 const regionsEl = document.getElementById('regions');
 const statusEl = document.getElementById('status');
 const cardsEl = document.getElementById('cards');
+const mapEl = document.getElementById('map');
 
 // 데이터는 웹에서 모은 것이라 innerHTML 대신 textContent 로만 넣는다.
 function el(tag, text, className) {
@@ -10,9 +11,54 @@ function el(tag, text, className) {
   return node;
 }
 
-function card(place) {
+// 지도 라이브러리를 못 불러와도(오프라인 등) 카드는 그대로 나와야 한다.
+const map = window.L && L.map('map', { scrollWheelZoom: false }).setView([37.5665, 126.978], 11);
+const markers = map && L.layerGroup().addTo(map);
+if (map) {
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  }).addTo(map);
+} else {
+  mapEl.hidden = true;
+}
+
+const hasSpot = (p) => Number.isFinite(p.lat) && Number.isFinite(p.lng);
+
+// 핀 색은 style.css 의 .pin 에서 정한다.
+function pin(place) {
+  const popup = el('div', '');
+  popup.append(el('strong', place.name), el('div', place.desc));
+  return L.circleMarker([place.lat, place.lng], { radius: 9, className: 'pin' }).bindPopup(popup);
+}
+
+function showPins(found) {
+  if (!map) return new Map();
+  const pins = new Map(found.filter(hasSpot).map((p) => [p, pin(p)]));
+  markers.clearLayers();
+  pins.forEach((marker) => markers.addLayer(marker));
+  mapEl.hidden = pins.size === 0;
+  if (pins.size) {
+    map.invalidateSize();
+    map.fitBounds(found.filter(hasSpot).map((p) => [p.lat, p.lng]), { padding: [40, 40], maxZoom: 15 });
+  }
+  return pins;
+}
+
+function card(place, marker) {
   const li = document.createElement('li');
   li.append(el('span', place.kind, 'kind'), el('h3', place.name), el('p', place.desc));
+  if (marker) {
+    const button = el('button', '지도에서 보기', 'locate');
+    button.type = 'button';
+    button.setAttribute('aria-label', `${place.name} 지도에서 보기`);
+    button.addEventListener('click', () => {
+      mapEl.scrollIntoView({ block: 'nearest' });
+      map.setView(marker.getLatLng(), 15);
+      marker.openPopup();
+    });
+    li.append(button);
+  }
   if (/^https?:\/\//.test(place.source)) {
     const link = el('a', '참고한 곳 보기');
     link.href = place.source;
@@ -29,7 +75,8 @@ function show(region, places) {
   for (const button of regionsEl.children) {
     button.setAttribute('aria-pressed', String(button.textContent === region));
   }
-  cardsEl.replaceChildren(...found.map(card));
+  const pins = showPins(found);
+  cardsEl.replaceChildren(...found.map((p) => card(p, pins.get(p))));
   statusEl.textContent = found.length ? `${region} 추천 ${found.length}곳` : `${region}에는 아직 장소가 없어요.`;
 }
 

@@ -46,6 +46,34 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--blossom-deep); 
 
 #status { text-align: center; margin: 24px 0 16px; }
 
+/* isolation: 지도 내부의 z-index 가 페이지 위로 올라오지 않게 */
+#map {
+  height: 360px;
+  margin-bottom: 16px;
+  border: 2px solid var(--blossom);
+  border-radius: 16px;
+  isolation: isolate;
+}
+
+#map .pin { stroke: var(--blossom-deep); stroke-width: 2; fill: var(--blossom); fill-opacity: 0.9; }
+#map a { color: var(--blossom-deep); }
+.leaflet-popup-content { color: var(--text); font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif; }
+
+.locate {
+  display: block;
+  margin-bottom: 10px;
+  padding: 6px 14px;
+  border: 1px solid var(--blossom);
+  border-radius: 999px;
+  background: var(--blossom-light);
+  color: var(--blossom-deep);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.locate:hover { background: var(--blossom); color: var(--text); }
+
 #cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));

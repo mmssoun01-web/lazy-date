@@ -33,658 +33,846 @@
       "name": "경복궁",
       "desc": "조선의 으뜸 궁궐",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81",
+      "lat": 37.57861,
+      "lng": 126.97722
     },
     {
       "region": "종로구",
       "name": "창덕궁",
       "desc": "후원이 아름다운 조선 궁궐",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EB%8D%95%EA%B6%81"
+      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EB%8D%95%EA%B6%81",
+      "lat": 37.57948,
+      "lng": 126.99118
     },
     {
       "region": "종로구",
       "name": "창경궁",
       "desc": "창덕궁과 이어진 고즈넉한 궁궐",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EA%B2%BD%EA%B6%81"
+      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EA%B2%BD%EA%B6%81",
+      "lat": 37.57878,
+      "lng": 126.99497
     },
     {
       "region": "종로구",
       "name": "종묘",
       "desc": "조선 왕과 왕비의 신주를 모신 곳",
       "kind": "사당",
-      "source": "https://ko.wikipedia.org/wiki/%EC%A2%85%EB%AC%98"
+      "source": "https://ko.wikipedia.org/wiki/%EC%A2%85%EB%AC%98",
+      "lat": 37.57444,
+      "lng": 126.99417
     },
     {
       "region": "종로구",
       "name": "북촌한옥마을",
       "desc": "궁궐 사이 골목에 한옥이 모인 동네",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "lat": 37.58306,
+      "lng": 126.98361
     },
     {
       "region": "종로구",
       "name": "인왕산",
       "desc": "바위 능선에서 도심이 보이는 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%99%95%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%99%95%EC%82%B0",
+      "lat": 37.58472,
+      "lng": 126.95861
     },
     {
       "region": "종로구",
       "name": "인사동",
       "desc": "전통문화의 멋이 남은 거리",
       "kind": "거리",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%82%AC%EB%8F%99"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%82%AC%EB%8F%99",
+      "lat": 37.573,
+      "lng": 126.986
     },
     {
       "region": "종로구",
       "name": "광장시장",
       "desc": "먹거리로 사랑받는 오래된 시장",
       "kind": "시장",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5",
+      "lat": 37.57,
+      "lng": 126.999
     },
     {
       "region": "종로구",
       "name": "국립민속박물관",
       "desc": "옛 생활 문화를 보여 주는 박물관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 37.57948,
+      "lng": 126.97876
     },
     {
       "region": "중구",
       "name": "덕수궁",
       "desc": "대한제국의 역사가 깃든 궁궐",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/%EB%8D%95%EC%88%98%EA%B6%81"
+      "source": "https://ko.wikipedia.org/wiki/%EB%8D%95%EC%88%98%EA%B6%81",
+      "lat": 37.56583,
+      "lng": 126.97472
     },
     {
       "region": "중구",
       "name": "숭례문",
       "desc": "남대문으로 불리는 도성의 남쪽 문",
       "kind": "성문",
-      "source": "https://ko.wikipedia.org/wiki/%EC%88%AD%EB%A1%80%EB%AC%B8"
+      "source": "https://ko.wikipedia.org/wiki/%EC%88%AD%EB%A1%80%EB%AC%B8",
+      "lat": 37.55972,
+      "lng": 126.97528
     },
     {
       "region": "중구",
       "name": "명동",
       "desc": "쇼핑객으로 붐비는 도심 번화가",
       "kind": "거리",
-      "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99"
+      "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99",
+      "lat": 37.5637,
+      "lng": 126.984
     },
     {
       "region": "중구",
       "name": "남대문시장",
       "desc": "숭례문 옆의 큰 전통시장",
       "kind": "시장",
-      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5"
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
+      "lat": 37.55944,
+      "lng": 126.97742
     },
     {
       "region": "중구",
       "name": "동대문디자인플라자",
       "desc": "자하 하디드가 설계한 문화 공간",
       "kind": "건축",
-      "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%8C%80%EB%AC%B8_%EB%94%94%EC%9E%90%EC%9D%B8_%ED%94%8C%EB%9D%BC%EC%9E%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%8C%80%EB%AC%B8_%EB%94%94%EC%9E%90%EC%9D%B8_%ED%94%8C%EB%9D%BC%EC%9E%90",
+      "lat": 37.5669,
+      "lng": 127.0094
     },
     {
       "region": "중구",
       "name": "남산골한옥마을",
       "desc": "옛 한옥을 옮겨 모은 전통 마을",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0%EA%B3%A8%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0%EA%B3%A8%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "lat": 37.55917,
+      "lng": 126.99389
     },
     {
       "region": "중구",
       "name": "명동성당",
       "desc": "한국 천주교를 대표하는 대성당",
       "kind": "성당",
-      "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%84%B1%EB%8B%B9"
+      "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%84%B1%EB%8B%B9",
+      "lat": 37.56417,
+      "lng": 126.98731
     },
     {
       "region": "중구",
       "name": "청계천",
       "desc": "도심을 가로지르는 산책 물길",
       "kind": "하천",
-      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%B2%9C"
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%B2%9C",
+      "lat": 37.56902,
+      "lng": 126.97771
     },
     {
       "region": "용산구",
       "name": "국립중앙박물관",
       "desc": "한국 역사와 미술을 모은 대표 박물관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 37.52393,
+      "lng": 126.98049
     },
     {
       "region": "용산구",
       "name": "N서울타워",
       "desc": "남산 위에서 서울을 내려다보는 탑",
       "kind": "전망대",
-      "source": "https://ko.wikipedia.org/wiki/YTN%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C"
+      "source": "https://ko.wikipedia.org/wiki/YTN%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+      "lat": 37.55143,
+      "lng": 126.988
     },
     {
       "region": "용산구",
       "name": "전쟁기념관",
       "desc": "전쟁의 역사를 돌아보는 전시관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9F%81%EA%B8%B0%EB%85%90%EA%B4%80_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9F%81%EA%B8%B0%EB%85%90%EA%B4%80_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)",
+      "lat": 37.5365,
+      "lng": 126.9771
     },
     {
       "region": "용산구",
       "name": "이태원",
       "desc": "여러 나라 문화가 어우러진 동네",
       "kind": "거리",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%9C%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%9C%EC%9B%90",
+      "lat": 37.54,
+      "lng": 126.99194
     },
     {
       "region": "용산구",
       "name": "리움미술관",
       "desc": "세계적 건축가 3인이 설계한 미술관",
       "kind": "미술관",
-      "source": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "lat": 37.53797,
+      "lng": 126.99949
     },
     {
       "region": "성동구",
       "name": "서울숲",
       "desc": "숲과 산책로가 있는 큰 도심 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2",
+      "lat": 37.54463,
+      "lng": 127.03984
     },
     {
       "region": "성동구",
       "name": "응봉산",
       "desc": "봄 개나리로 이름난 한강변 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%91%EB%B4%89%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%91%EB%B4%89%EC%82%B0_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.5478,
+      "lng": 127.0299
     },
     {
       "region": "성동구",
       "name": "살곶이다리",
       "desc": "현존하는 가장 긴 조선 돌다리",
       "kind": "다리",
-      "source": "https://ko.wikipedia.org/wiki/%EC%82%B4%EA%B3%B6%EC%9D%B4%EB%8B%A4%EB%A6%AC"
+      "source": "https://ko.wikipedia.org/wiki/%EC%82%B4%EA%B3%B6%EC%9D%B4%EB%8B%A4%EB%A6%AC",
+      "lat": 37.55333,
+      "lng": 127.04639
     },
     {
       "region": "광진구",
       "name": "서울어린이대공원",
       "desc": "온 가족이 쉬어 가는 큰 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%8C%80%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%8C%80%EA%B3%B5%EC%9B%90",
+      "lat": 37.546,
+      "lng": 127.08
     },
     {
       "region": "광진구",
       "name": "아차산",
       "desc": "광진·중랑·구리에 걸친 화강암 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B0%A8%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B0%A8%EC%82%B0",
+      "lat": 37.5711,
+      "lng": 127.1044
     },
     {
       "region": "광진구",
       "name": "뚝섬한강공원",
       "desc": "강변에서 쉬기 좋은 한강 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%9A%9D%EC%84%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%9A%9D%EC%84%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
+      "lat": 37.52803,
+      "lng": 127.07633
     },
     {
       "region": "동대문구",
       "name": "홍릉숲",
       "desc": "한국 최초의 수목원",
       "kind": "수목원",
-      "source": "https://ko.wikipedia.org/wiki/%ED%99%8D%EB%A6%89%EC%88%98%EB%AA%A9%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%ED%99%8D%EB%A6%89%EC%88%98%EB%AA%A9%EC%9B%90",
+      "lat": 37.59306,
+      "lng": 127.04372
     },
     {
       "region": "동대문구",
       "name": "경동시장",
       "desc": "한약재로 유명한 큰 재래시장",
       "kind": "시장",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%8F%99%EC%8B%9C%EC%9E%A5"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%8F%99%EC%8B%9C%EC%9E%A5",
+      "lat": 37.581,
+      "lng": 127.037
     },
     {
       "region": "동대문구",
       "name": "세종대왕기념관",
       "desc": "세종의 업적을 기리는 기념관",
       "kind": "기념관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%A2%85%EB%8C%80%EC%99%95%EA%B8%B0%EB%85%90%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%A2%85%EB%8C%80%EC%99%95%EA%B8%B0%EB%85%90%EA%B4%80",
+      "lat": 37.5907,
+      "lng": 127.0436
     },
     {
       "region": "동대문구",
       "name": "선농단",
       "desc": "조선 때 농사 신에게 제사 지낸 곳",
       "kind": "유적",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%84%A0%EB%86%8D%EB%8B%A8"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%84%A0%EB%86%8D%EB%8B%A8",
+      "lat": 37.58083,
+      "lng": 127.03222
     },
     {
       "region": "중랑구",
       "name": "용마산",
       "desc": "아차산 줄기의 가장 높은 봉우리",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EB%A7%88%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EB%A7%88%EC%82%B0_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.5712,
+      "lng": 127.0957
     },
     {
       "region": "중랑구",
       "name": "망우역사문화공원",
       "desc": "근현대 인물들이 잠든 역사 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%A7%9D%EC%9A%B0_%EC%97%AD%EC%82%AC_%EB%AC%B8%ED%99%94%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%A7%9D%EC%9A%B0_%EC%97%AD%EC%82%AC_%EB%AC%B8%ED%99%94%EA%B3%B5%EC%9B%90",
+      "lat": 37.5986,
+      "lng": 127.1144
     },
     {
       "region": "중랑구",
       "name": "봉화산",
       "desc": "평지에 솟은 나지막한 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%ED%99%94%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%ED%99%94%EC%82%B0_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.6085,
+      "lng": 127.0872
     },
     {
       "region": "성북구",
       "name": "정릉",
       "desc": "태조의 비 신덕왕후가 잠든 능",
       "kind": "왕릉",
-      "source": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%A6%89_(%EC%8B%A0%EB%8D%95%EC%99%95%ED%9B%84)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%A6%89_(%EC%8B%A0%EB%8D%95%EC%99%95%ED%9B%84)",
+      "lat": 37.60139,
+      "lng": 127.00194
     },
     {
       "region": "성북구",
       "name": "길상사",
       "desc": "성북동의 고즈넉한 도심 사찰",
       "kind": "사찰",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EC%83%81%EC%82%AC_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EC%83%81%EC%82%AC_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.59913,
+      "lng": 126.99427
     },
     {
       "region": "성북구",
       "name": "의릉",
       "desc": "조선 경종과 선의왕후의 능",
       "kind": "왕릉",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%98%EB%A6%89_(%EC%A1%B0%EC%84%A0_%EA%B2%BD%EC%A2%85)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%98%EB%A6%89_(%EC%A1%B0%EC%84%A0_%EA%B2%BD%EC%A2%85)",
+      "lat": 37.60389,
+      "lng": 127.0575
     },
     {
       "region": "성북구",
       "name": "간송미술관",
       "desc": "국내 최초의 근대식 사립박물관",
       "kind": "미술관",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B0%84%EC%86%A1%EB%AF%B8%EC%88%A0%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B0%84%EC%86%A1%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "lat": 37.5942,
+      "lng": 126.99658
     },
     {
       "region": "강북구",
       "name": "북한산",
       "desc": "화강암 봉우리가 웅장한 명산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0",
+      "lat": 37.66083,
+      "lng": 126.99333
     },
     {
       "region": "강북구",
       "name": "북서울꿈의숲",
       "desc": "강북의 넓은 숲 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%84%9C%EC%9A%B8_%EA%BF%88%EC%9D%98%EC%88%B2"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%84%9C%EC%9A%B8_%EA%BF%88%EC%9D%98%EC%88%B2",
+      "lat": 37.62105,
+      "lng": 127.04108
     },
     {
       "region": "강북구",
       "name": "국립4·19민주묘지",
       "desc": "4·19 혁명 희생자를 기리는 곳",
       "kind": "묘역",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD4%C2%B719%EB%AF%BC%EC%A3%BC%EB%AC%98%EC%A7%80"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD4%C2%B719%EB%AF%BC%EC%A3%BC%EB%AC%98%EC%A7%80",
+      "lat": 37.64833,
+      "lng": 127.0075
     },
     {
       "region": "도봉구",
       "name": "도봉산",
       "desc": "북한산국립공원의 화강암 명산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%B4%89%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%B4%89%EC%82%B0",
+      "lat": 37.70056,
+      "lng": 127.01556
     },
     {
       "region": "도봉구",
       "name": "서울창포원",
       "desc": "창포꽃이 피는 특색 있는 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%B0%BD%ED%8F%AC%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%B0%BD%ED%8F%AC%EC%9B%90",
+      "lat": 37.6894,
+      "lng": 127.0478
     },
     {
       "region": "도봉구",
       "name": "둘리뮤지엄",
       "desc": "아기공룡 둘리를 만나는 체험 공간",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EB%91%98%EB%A6%AC%EB%AE%A4%EC%A7%80%EC%97%84"
+      "source": "https://ko.wikipedia.org/wiki/%EB%91%98%EB%A6%AC%EB%AE%A4%EC%A7%80%EC%97%84",
+      "lat": 37.6524,
+      "lng": 127.0277
     },
     {
       "region": "노원구",
       "name": "수락산",
       "desc": "바위가 많은 서울 북동쪽의 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%9D%BD%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%9D%BD%EC%82%B0",
+      "lat": 37.6961,
+      "lng": 127.082
     },
     {
       "region": "노원구",
       "name": "불암산",
       "desc": "거대한 바위 봉우리가 있는 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B6%88%EC%95%94%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%88%EC%95%94%EC%82%B0",
+      "lat": 37.6636,
+      "lng": 127.0952
     },
     {
       "region": "노원구",
       "name": "태릉과 강릉",
       "desc": "문정왕후의 태릉과 명종의 강릉",
       "kind": "왕릉",
-      "source": "https://ko.wikipedia.org/wiki/%ED%83%9C%EA%B0%95%EB%A6%89"
+      "source": "https://ko.wikipedia.org/wiki/%ED%83%9C%EA%B0%95%EB%A6%89",
+      "lat": 37.635,
+      "lng": 127.10333
     },
     {
       "region": "노원구",
       "name": "서울시립과학관",
       "desc": "직접 체험하며 배우는 과학관",
       "kind": "과학관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EA%B3%BC%ED%95%99%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EA%B3%BC%ED%95%99%EA%B4%80",
+      "lat": 37.64155,
+      "lng": 127.07759
     },
     {
       "region": "은평구",
       "name": "진관사",
       "desc": "고려 현종 때부터 이어온 사찰",
       "kind": "사찰",
-      "source": "https://ko.wikipedia.org/wiki/%EC%A7%84%EA%B4%80%EC%82%AC"
+      "source": "https://ko.wikipedia.org/wiki/%EC%A7%84%EA%B4%80%EC%82%AC",
+      "lat": 37.63813,
+      "lng": 126.94694
     },
     {
       "region": "은평구",
       "name": "은평한옥마을",
       "desc": "북한산 곁의 현대식 한옥마을",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%80%ED%8F%89%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%80%ED%8F%89%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "lat": 37.64053,
+      "lng": 126.93887
     },
     {
       "region": "서대문구",
       "name": "서대문형무소역사관",
       "desc": "독립운동가들이 갇혔던 옛 형무소",
       "kind": "역사관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C",
+      "lat": 37.57442,
+      "lng": 126.95663
     },
     {
       "region": "서대문구",
       "name": "독립문",
       "desc": "자주 독립의 뜻을 담은 기념문",
       "kind": "기념물",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EB%8F%85%EB%A6%BD%EB%AC%B8"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EB%8F%85%EB%A6%BD%EB%AC%B8",
+      "lat": 37.5725,
+      "lng": 126.95972
     },
     {
       "region": "서대문구",
       "name": "서대문자연사박물관",
       "desc": "자연의 역사를 만나는 박물관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%8C%80%EB%AC%B8%EC%9E%90%EC%97%B0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%8C%80%EB%AC%B8%EC%9E%90%EC%97%B0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 37.57655,
+      "lng": 126.93778
     },
     {
       "region": "서대문구",
       "name": "안산",
       "desc": "인왕산과 마주한 도심 속 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%82%B0_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.57667,
+      "lng": 126.945
     },
     {
       "region": "마포구",
       "name": "월드컵공원",
       "desc": "쓰레기 매립지에서 되살아난 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%B5%EC%9B%90",
+      "lat": 37.57,
+      "lng": 126.89
     },
     {
       "region": "마포구",
       "name": "홍대",
       "desc": "젊은 감각이 넘치는 대표 번화가",
       "kind": "거리",
-      "source": "https://ko.wikipedia.org/wiki/%ED%99%8D%EB%8C%80_(%EC%A7%80%EC%97%AD)"
+      "source": "https://ko.wikipedia.org/wiki/%ED%99%8D%EB%8C%80_(%EC%A7%80%EC%97%AD)",
+      "lat": 37.55528,
+      "lng": 126.92333
     },
     {
       "region": "마포구",
       "name": "서울월드컵경기장",
       "desc": "2002 월드컵이 열린 축구장",
       "kind": "경기장",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5",
+      "lat": 37.56823,
+      "lng": 126.89724
     },
     {
       "region": "양천구",
       "name": "서서울호수공원",
       "desc": "옛 정수장을 고쳐 만든 호수 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%84%9C%EC%9A%B8%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%84%9C%EC%9A%B8%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90",
+      "lat": 37.5276,
+      "lng": 126.8297
     },
     {
       "region": "양천구",
       "name": "파리공원",
       "desc": "한·불 수교 100주년 기념 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%EA%B3%B5%EC%9B%90",
+      "lat": 37.5344,
+      "lng": 126.8771
     },
     {
       "region": "양천구",
       "name": "용왕산",
       "desc": "목동에 있는 나지막한 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%99%95%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%99%95%EC%82%B0",
+      "lat": 37.5422,
+      "lng": 126.878
     },
     {
       "region": "강서구",
       "name": "서울식물원",
       "desc": "마곡에 자리한 식물원 겸 생태공원",
       "kind": "식물원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90",
+      "lat": 37.57234,
+      "lng": 126.83448
     },
     {
       "region": "강서구",
       "name": "국립항공박물관",
       "desc": "김포공항 곁의 항공 전문 박물관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%95%AD%EA%B3%B5%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%95%AD%EA%B3%B5%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 37.55665,
+      "lng": 126.80833
     },
     {
       "region": "강서구",
       "name": "허준박물관",
       "desc": "동의보감의 허준을 기리는 박물관",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%ED%97%88%EC%A4%80%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "source": "https://ko.wikipedia.org/wiki/%ED%97%88%EC%A4%80%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "lat": 37.568,
+      "lng": 126.851
     },
     {
       "region": "구로구",
       "name": "푸른수목원",
       "desc": "서울시 첫 시립 수목원",
       "kind": "수목원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%91%B8%EB%A5%B8%EC%88%98%EB%AA%A9%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%91%B8%EB%A5%B8%EC%88%98%EB%AA%A9%EC%9B%90",
+      "lat": 37.48409,
+      "lng": 126.82542
     },
     {
       "region": "구로구",
       "name": "고척스카이돔",
       "desc": "지붕 덮인 국내 대표 돔 야구장",
       "kind": "경기장",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94",
+      "lat": 37.49833,
+      "lng": 126.86667
     },
     {
       "region": "금천구",
       "name": "호암산",
       "desc": "호랑이를 닮은 관악산 서쪽 봉우리",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%95%94%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%95%94%EC%82%B0",
+      "lat": 37.45176,
+      "lng": 126.93561
     },
     {
       "region": "금천구",
       "name": "호압사",
       "desc": "조선 태종 때 세웠다는 산사",
       "kind": "사찰",
-      "source": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%95%95%EC%82%AC"
+      "source": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%95%95%EC%82%AC",
+      "lat": 37.4524,
+      "lng": 126.9254
     },
     {
       "region": "금천구",
       "name": "호암산성",
       "desc": "호암산에 남은 옛 산성",
       "kind": "유적",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%ED%98%B8%EC%95%94%EC%82%B0%EC%84%B1"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%ED%98%B8%EC%95%94%EC%82%B0%EC%84%B1",
+      "lat": 37.44639,
+      "lng": 126.91444
     },
     {
       "region": "영등포구",
       "name": "선유도공원",
       "desc": "한강의 섬에 만든 생태 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9C%A0%EB%8F%84%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9C%A0%EB%8F%84%EA%B3%B5%EC%9B%90",
+      "lat": 37.54369,
+      "lng": 126.89981
     },
     {
       "region": "영등포구",
       "name": "63빌딩",
       "desc": "여의도를 상징하는 고층 빌딩",
       "kind": "건축",
-      "source": "https://ko.wikipedia.org/wiki/63%EB%B9%8C%EB%94%A9"
+      "source": "https://ko.wikipedia.org/wiki/63%EB%B9%8C%EB%94%A9",
+      "lat": 37.51938,
+      "lng": 126.94021
     },
     {
       "region": "영등포구",
       "name": "국회의사당",
       "desc": "둥근 돔 지붕의 국회 건물",
       "kind": "건축",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%82%AC%EB%8B%B9_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%82%AC%EB%8B%B9_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)",
+      "lat": 37.532,
+      "lng": 126.91407
     },
     {
       "region": "동작구",
       "name": "국립서울현충원",
       "desc": "호국영령을 모신 국립묘지",
       "kind": "묘역",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%84%9C%EC%9A%B8%ED%98%84%EC%B6%A9%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%84%9C%EC%9A%B8%ED%98%84%EC%B6%A9%EC%9B%90",
+      "lat": 37.5006,
+      "lng": 126.97264
     },
     {
       "region": "동작구",
       "name": "노량진수산시장",
       "desc": "싱싱한 해산물이 모이는 수산시장",
       "kind": "시장",
-      "source": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5"
+      "source": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5",
+      "lat": 37.51523,
+      "lng": 126.94106
     },
     {
       "region": "동작구",
       "name": "보라매공원",
       "desc": "옛 공군사관학교 터의 큰 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%9D%BC%EB%A7%A4%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%9D%BC%EB%A7%A4%EA%B3%B5%EC%9B%90",
+      "lat": 37.49145,
+      "lng": 126.91893
     },
     {
       "region": "동작구",
       "name": "사육신공원",
       "desc": "단종에게 충절 지킨 사육신의 묘역",
       "kind": "묘역",
-      "source": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9C%A1%EC%8B%A0%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9C%A1%EC%8B%A0%EA%B3%B5%EC%9B%90",
+      "lat": 37.51405,
+      "lng": 126.94863
     },
     {
       "region": "관악구",
       "name": "관악산",
       "desc": "서울 남쪽을 대표하는 바위산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%95%85%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%95%85%EC%82%B0",
+      "lat": 37.44556,
+      "lng": 126.96361
     },
     {
       "region": "관악구",
       "name": "낙성대",
       "desc": "강감찬 장군이 태어난 곳",
       "kind": "유적",
-      "source": "https://ko.wikipedia.org/wiki/%EB%82%99%EC%84%B1%EB%8C%80"
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%99%EC%84%B1%EB%8C%80",
+      "lat": 37.47106,
+      "lng": 126.96
     },
     {
       "region": "서초구",
       "name": "예술의전당",
       "desc": "공연과 전시를 아우르는 예술 명소",
       "kind": "공연장",
-      "source": "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9"
+      "source": "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9",
+      "lat": 37.48043,
+      "lng": 127.01119
     },
     {
       "region": "서초구",
       "name": "반포한강공원",
       "desc": "무지개분수로 유명한 한강 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B0%98%ED%8F%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B0%98%ED%8F%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
+      "lat": 37.5147,
+      "lng": 127.00492
     },
     {
       "region": "서초구",
       "name": "세빛섬",
       "desc": "한강에 떠 있는 인공섬 문화 공간",
       "kind": "건축",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%B9%9B%EC%84%AC"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%B9%9B%EC%84%AC",
+      "lat": 37.51227,
+      "lng": 126.99527
     },
     {
       "region": "서초구",
       "name": "청계산",
       "desc": "서초 남쪽의 인기 등산 코스",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%82%B0_(%EA%B2%BD%EA%B8%B0%2F%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%82%B0_(%EA%B2%BD%EA%B8%B0%2F%EC%84%9C%EC%9A%B8)",
+      "lat": 37.41417,
+      "lng": 127.04139
     },
     {
       "region": "강남구",
       "name": "봉은사",
       "desc": "빌딩 숲 속 삼성동의 오래된 사찰",
       "kind": "사찰",
-      "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC"
+      "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC",
+      "lat": 37.515,
+      "lng": 127.05778
     },
     {
       "region": "강남구",
       "name": "선정릉",
       "desc": "도심 속에 자리한 조선 왕릉",
       "kind": "왕릉",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%A0%95%EB%A6%89"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%A0%95%EB%A6%89",
+      "lat": 37.50889,
+      "lng": 127.04917
     },
     {
       "region": "강남구",
       "name": "코엑스몰",
       "desc": "삼성동의 거대한 지하 쇼핑 공간",
       "kind": "쇼핑몰",
-      "source": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C_%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C_%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0",
+      "lat": 37.51194,
+      "lng": 127.05889
     },
     {
       "region": "강남구",
       "name": "도산공원",
       "desc": "도산 안창호를 기리는 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EC%82%B0%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EC%82%B0%EA%B3%B5%EC%9B%90",
+      "lat": 37.52,
+      "lng": 127.04
     },
     {
       "region": "송파구",
       "name": "롯데월드",
       "desc": "실내외 놀이시설을 갖춘 테마파크",
       "kind": "테마파크",
-      "source": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C"
+      "source": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C",
+      "lat": 37.51119,
+      "lng": 127.09811
     },
     {
       "region": "송파구",
       "name": "롯데월드타워",
       "desc": "123층, 555m의 초고층 빌딩",
       "kind": "전망대",
-      "source": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C"
+      "source": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C",
+      "lat": 37.5125,
+      "lng": 127.10278
     },
     {
       "region": "송파구",
       "name": "석촌호수",
       "desc": "잠실의 산책 명소 호수 공원",
       "kind": "호수",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90",
+      "lat": 37.51,
+      "lng": 127.103
     },
     {
       "region": "송파구",
       "name": "올림픽공원",
       "desc": "1988 올림픽을 위해 만든 넓은 공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90_(%EC%84%9C%EC%9A%B8)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90_(%EC%84%9C%EC%9A%B8)",
+      "lat": 37.5203,
+      "lng": 127.1225
     },
     {
       "region": "송파구",
       "name": "풍납토성",
       "desc": "백제 초기 도성으로 추정되는 토성",
       "kind": "유적",
-      "source": "https://ko.wikipedia.org/wiki/%ED%92%8D%EB%82%A9%ED%86%A0%EC%84%B1"
+      "source": "https://ko.wikipedia.org/wiki/%ED%92%8D%EB%82%A9%ED%86%A0%EC%84%B1",
+      "lat": 37.53889,
+      "lng": 127.12083
     },
     {
       "region": "강동구",
       "name": "암사동 선사유적",
       "desc": "신석기 시대 집터가 남은 선사 유적",
       "kind": "유적",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%95%94%EC%82%AC%EB%8F%99_%EC%9C%A0%EC%A0%81"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%95%94%EC%82%AC%EB%8F%99_%EC%9C%A0%EC%A0%81",
+      "lat": 37.56056,
+      "lng": 127.13028
     },
     {
       "region": "강동구",
       "name": "길동생태공원",
       "desc": "자연을 관찰하는 도심 생태공원",
       "kind": "공원",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EB%8F%99%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EB%8F%99%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90",
+      "lat": 37.5404,
+      "lng": 127.1563
     },
     {
       "region": "강동구",
       "name": "일자산",
       "desc": "하남시와 경계를 이루는 완만한 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EC%9E%90%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EC%9E%90%EC%82%B0",
+      "lat": 37.53231,
+      "lng": 127.15199
     }
   ]
 }
